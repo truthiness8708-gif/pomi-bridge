@@ -1,0 +1,20 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/security/v1"
+  ],
+  "id": "https://truthiness8708-gif.github.io/pomi-bridge/actor.json",
+  "type": "Service",
+  "preferredUsername": "pomi-bridge",
+  "name": "SetTalk Pomi Bridge",
+  "inbox": "https://pomi-bridge.vercel.app/api/inbox",
+  "outbox": "https://truthiness8708-gif.github.io/pomi-bridge/outbox.json",
+  "followers": "https://truthiness8708-gif.github.io/pomi-bridge/followers.json",
+  "following": "https://truthiness8708-gif.github.io/pomi-bridge/following.json",
+  "manuallyApprovesFollowers": true,
+  "publicKey": {
+    "id": "https://truthiness8708-gif.github.io/pomi-bridge/actor.json#main-key",
+    "owner": "https://truthiness8708-gif.github.io/pomi-bridge/actor.json",
+    "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApw0tFw/jZwXBCsG0tSyY\nfZtH/gtaFWGrraRoBjW6RNucc3Bu5SjNw5MaEfdKRIVvhZ7dLLks2j3ebspM0BtO\ns6k8Q+/o4/h0jwEapwUOuyfwvWTSGqXVc0wVzL0sl5hcBRdGoSC1hoUucasaqOcL\nCe93mExNBOGtvTT9nZ3mTALUnm70w3xZ/lOjMzFDc58PklUH2mkXas9eqicxn3ZU\niNo2B4HONSqyiT1RiZQgHhPgLV/hHQUblAcVkgoKuONGcFdqHqc9OtMGSyDl1W2D\nDL9Zj0TWmkjcmkVfhAwRpcqr2LRe5wyPxcZLvxJ1DmRByJ7BjtX3ds6eAAPGWUda\nKQIDAQAB\n-----END PUBLIC KEY-----\n"
+  }
+}
